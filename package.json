@@ -1,0 +1,16 @@
+{
+  "name": "interlude-new-tab-piano",
+  "version": "1.14.0",
+  "private": true,
+  "description": "An offline piano for Chrome's new tab page",
+  "license": "MIT",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test tests/catalog.test.cjs",
+    "test:browser": "npm run build && node tests/browser.cjs && node tests/midi.cjs",
+    "format:check": "prettier --check scripts tests extension/*.js extension/*.css",
+    "check": "npm run format:check && npm test && npm run test:browser"
+  },
+  "devDependencies": {"playwright": "1.66.1", "prettier": "3.10.3"}
+}

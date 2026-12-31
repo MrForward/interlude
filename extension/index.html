@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interlude</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="dawn" aria-hidden="true"></canvas>
+<canvas id="waves" aria-hidden="true"></canvas><header><div class="logo"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Interlude</div>
+<button id="browse" aria-label="Melody library" title="Melody library"><img src="music-notes-fill.svg" alt=""><span>Library</span></button><button id="switch">Free play</button><button id="view" aria-label="Scenery and timing settings" popovertarget="settings"><img alt="" src="moon-stars-fill.svg"></button>
+<div id="settings" popover><label>Scenery<select id="scenery"><option value="Auto">Use local time</option><option>Morning</option><option>Day</option><option>Sunset</option><option>Night</option></select></label><label>Tempo<select id="tempo"><option value="330">Slow</option><option value="235" selected>Relaxed</option><option value="170">Brisk</option></select></label><label><input type="checkbox" id="motion" checked> Moving water</label><button id="clear">Reset local data</button><a href="privacy.html" target="_blank" rel="noopener">Privacy</a></div>
+<button id="mute"><img src="speaker-high-fill.svg" alt=""></button></header>
+<div id="particles" aria-hidden="true"></div><main>
+<section id="intro">
+<div class="label"><span></span></div>
+<h1>A familiar tune</h1>
+<p id="connection" hidden></p><p id="hint"></p>
+</section>
+<section id="instrument">
+<div id="steps" hidden aria-hidden="true"></div>
+<div id="rain" aria-hidden="true"></div><div id="manual" role="group" aria-label="Piano"></div>
+<div id="bar">
+<div id="tracker"><button id="restart" aria-label="Start over" title="Start over"><img src="arrow-counter-clockwise-fill.svg" alt=""></button><div id="progress" aria-hidden="true"></div><button id="skip" aria-label="Skip melody" title="Skip melody"><img src="skip-forward-fill.svg" alt=""></button></div>
+<div id="actions" hidden>
+<button id="replay"><img src="play-fill.svg" alt=""><span>Listen</span></button>
+<button id="guess"><img src="film-strip-fill.svg" alt=""><span>Guess the film</span></button>
+<button id="reveal">Reveal</button>
+<button id="retry">Play again</button><button id="again">Next melody<img src="arrow-right-fill.svg" alt=""></button>
+</div>
+<div id="practice" hidden>
+<button id="exitLesson">Free play</button><button id="repeatLesson">Restart</button><button id="advanceLesson">Next</button>
+</div><div id="range" hidden><button id="learn">Learn piano</button><button id="lower" aria-label="Lower octave">−</button><output id="octave"></output><button id="higher" aria-label="Higher octave">+</button></div>
+</div>
+</section>
+<div class="sr" role="status" id="status"></div>
+</main>
+<dialog aria-labelledby="clue">
+<button id="dismiss" aria-label="Close">×</button>
+<div class="label">SCENE CLUE</div>
+<h2 id="clue"></h2>
+<div id="answers"></div>
+<button id="pass">Show me the film</button>
+</dialog>
+<dialog id="library" aria-labelledby="libraryTitle">
+<div class="libtop">
+<button id="leave" aria-label="Close library">×</button>
+<h2 id="libraryTitle">Pick a melody</h2>
+<div id="mix" role="group" aria-label="Browse melodies">
+<button data-mix="picks">Picks</button><button data-mix="india">Indian films</button><button data-mix="screen">Film &amp; TV</button><button data-mix="pop">Pop</button><button data-mix="all">All 51</button>
+</div></div>
+<div id="scrollList"><div id="list"></div></div>
+<div class="libfoot"><button id="more">More picks</button><button id="surprise">Surprise me <img src="arrow-right-fill.svg" alt=""></button></div>
+<span class="sr" role="status" id="mixStatus"></span>
+</dialog>
+<script src="lake.js"></script><script src="films.js"></script><script src="piano.js"></script>
+<script src="guide.js"></script><script src="studio.js"></script></body></html>
