@@ -4,6 +4,8 @@
 
 # Interlude
 
+[![Interlude CI](https://github.com/MrForward/interlude/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MrForward/interlude/actions/workflows/ci.yml)
+
 **Turn a new tab into a piano break.**
 
 [Play in your browser](https://mrforward.github.io/interlude/) · [Download the extension](https://github.com/MrForward/interlude/releases/latest) · [Contribute](CONTRIBUTING.md)

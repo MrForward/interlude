@@ -30,6 +30,8 @@ npm run check
 
 The first command checks catalog and release invariants with Node alone. The last checks formatting, repeats those tests, builds both versions and runs the Chromium suite. Use `npx prettier --write path/to/changed.js` for individual files. If a browser test fails, include the failing step and browser version.
 
+[GitHub Actions](https://github.com/MrForward/interlude/actions/workflows/ci.yml) runs `npm run check` on Ubuntu with Node 22 for pull requests and pushes to main. First-time contributors may need a maintainer to approve a run. Open the Checks tab on your pull request to inspect failures. Pushing a fix starts a fresh run and cancels the previous one.
+
 For interaction changes, try mouse, keyboard, touch and reduced motion. Verify the tab stays silent until input. Pause halfway through a tune, switch to Free play, then return. Include before and after screenshots for visual changes. Leave browser chrome, account details and unrelated tabs out of screenshots.
 
 ## Music and privacy
